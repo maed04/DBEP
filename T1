@@ -1,0 +1,13 @@
+Crear la carpeta de respaldo
+#!/bin/bash
+FECHA=$(date +%Y-%m-%d)
+mkdir -p Semana/"FECHA"
+
+Comprime la carpeta
+#!/bin/bash
+FECHA=$(date +%Y-%m-%d)
+zip -r "Respaldo$FECHA" Semana
+rm -r Semana
+
+descomprimir el zip
+unzip Archivo.zip
